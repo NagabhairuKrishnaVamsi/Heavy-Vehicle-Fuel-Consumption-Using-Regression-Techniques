@@ -1,0 +1,40 @@
+,Importance
+Power_Demand_Index,0.27647942
+Vehicle_Type_Light Truck,0.15599565
+Road_Condition_Rural,0.06241316
+Road_Condition_Off-road,0.057785314
+Speed_kmph,0.057502396
+Road_Condition_Hilly,0.055414
+Road_Condition_Urban,0.055290684
+Driver_Behavior_Aggressive,0.046846382
+Road_Condition_Highway,0.044748668
+Gross_Weight_kg,0.032700606
+Vehicle_Type_Dump Truck,0.022432648
+Driver_Behavior_Eco,0.0121203
+Weather_Snow,0.011580213
+Engine_Capacity_L,0.008896277
+Engine_Load_pct,0.008648937
+Idle_Time_pct,0.0080303885
+AC_Usage_Yes,0.00790917
+AC_Usage_No,0.0070204693
+Weather_Clear,0.0064912853
+Weather_Windy,0.005721482
+Kerb_Weight_kg,0.0056894673
+Engine_RPM,0.0055938754
+Vehicle_Age_Years,0.0051858984
+Payload_kg,0.004973534
+Acceleration_ms2,0.0034431072
+RPM_Deviation,0.0031407601
+Vehicle_Type_Bus,0.0030970196
+Weather_Foggy,0.0029579995
+Trip_Distance_km,0.0026863073
+Tyre_Pressure_psi,0.002536306
+Vehicle_Type_Medium Truck,0.002505162
+Driver_Behavior_Normal,0.0023550265
+Road_Gradient_pct,0.0023354618
+Vehicle_Type_Heavy Truck,0.002184424
+Payload_Ratio,0.002117924
+Ambient_Temp_C,0.0019590373
+Vehicle_Type_Trailer,0.0011210948
+Vehicle_Type_Tanker,0.0010791174
+Weather_Rainy,0.0010111447
